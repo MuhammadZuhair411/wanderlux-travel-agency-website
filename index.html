@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WanderLux Travel — Premium Tours, Destinations &amp; Travel Packages</title>
+  <meta name="description" content="WanderLux Travel is a premium international travel agency offering luxury tours, honeymoon packages, adventure trips and custom travel plans to 80+ destinations worldwide.">
+  <meta name="keywords" content="travel agency, tour packages, luxury travel, honeymoon packages, adventure tours, Maldives, Dubai, Switzerland, Bali, Skardu, travel booking">
+  <meta name="author" content="WanderLux Travel">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WanderLux Travel — Discover The World. Create Unforgettable Memories.">
+  <meta property="og:description" content="Premium international travel agency. 80+ destinations, 500+ tours completed, 25K+ happy travelers.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://www.wanderluxtravel.com">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="WanderLux Travel — Home">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+        </span>
+        <span class="logo-text">Wander<span>Lux</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-dropdown">
+            <button class="nav-link dropdown-toggle" id="destDropdownBtn" aria-expanded="false" aria-haspopup="true">
+              Destinations
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <ul class="dropdown-menu" aria-label="Destinations submenu">
+              <li><a href="#destinations" class="dropdown-link" data-dest="Maldives">Maldives</a></li>
+              <li><a href="#destinations" class="dropdown-link" data-dest="Dubai">Dubai</a></li>
+              <li><a href="#destinations" class="dropdown-link" data-dest="Switzerland">Switzerland</a></li>
+              <li><a href="#destinations" class="dropdown-link" data-dest="Bali">Bali</a></li>
+              <li><a href="#destinations" class="dropdown-link" data-dest="Skardu">Skardu</a></li>
+              <li><a href="#destinations" class="dropdown-link">All Destinations</a></li>
+            </ul>
+          </li>
+          <li><a href="#packages" class="nav-link">Tour Packages</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#blog" class="nav-link">Blog</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#booking" class="btn btn-primary btn-nav">Book a Trip</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero-bg" id="heroBg" role="img" aria-label="Tropical island beach with turquoise water at sunset"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="hero-tagline fade-up">✈ Premium Travel Agency Since 2016</span>
+        <h1 class="hero-title fade-up">
+          Discover The World.<br>
+          <span class="hero-rotator"><span id="rotatingText" class="rotating-text">Explore The World</span></span>
+        </h1>
+        <p class="hero-desc fade-up">Hand-crafted journeys to the planet's most breathtaking places. Luxury stays, expert guides and memories that last a lifetime — all at prices you'll love.</p>
+        <div class="hero-btns fade-up">
+          <a href="#packages" class="btn btn-primary btn-lg ripple">Explore Tours
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#booking" class="btn btn-glass btn-lg ripple">Plan My Trip</a>
+        </div>
+        <div class="hero-stats fade-up">
+          <div class="hero-stat"><strong>80+</strong><span>Destinations</span></div>
+          <div class="hero-stat"><strong>25K+</strong><span>Happy Travelers</span></div>
+          <div class="hero-stat"><strong>4.9★</strong><span>Average Rating</span></div>
+        </div>
+      </div>
+      <a href="#search" class="scroll-down" aria-label="Scroll down to search">
+        <span class="mouse"><span class="wheel"></span></span>
+        <span class="scroll-text">Scroll Down</span>
+      </a>
+    </section>
+
+    <!-- ================= SEARCH ================= -->
+    <section class="search-section" id="search" aria-label="Trip search">
+      <div class="container">
+        <form class="search-box glass" id="searchForm" novalidate>
+          <div class="search-field">
+            <label for="searchDestination">Destination</label>
+            <input type="text" id="searchDestination" name="destination" placeholder="Where to? e.g. Maldives" autocomplete="off" list="destList">
+            <datalist id="destList"></datalist>
+          </div>
+          <div class="search-field">
+            <label for="searchCheckin">Check-in</label>
+            <input type="date" id="searchCheckin" name="checkin">
+          </div>
+          <div class="search-field">
+            <label for="searchCheckout">Check-out</label>
+            <input type="date" id="searchCheckout" name="checkout">
+          </div>
+          <div class="search-field">
+            <label for="searchTravelers">Travelers</label>
+            <input type="number" id="searchTravelers" name="travelers" min="1" max="30" value="2">
+          </div>
+          <div class="search-field">
+            <label for="searchType">Travel Type</label>
+            <select id="searchType" name="type">
+              <option value="">Any Type</option>
+              <option value="adventure">Adventure</option>
+              <option value="honeymoon">Honeymoon</option>
+              <option value="family">Family</option>
+              <option value="luxury">Luxury</option>
+              <option value="cultural">Cultural</option>
+              <option value="beach">Beach</option>
+              <option value="wildlife">Wildlife</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary search-btn ripple">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+            Search Trips
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= DESTINATIONS ================= -->
+    <section class="section" id="destinations">
+      <div class="container">
+        <div class="section-head fade-up">
+          <span class="section-tag">Top Picks</span>
+          <h2 class="section-title">Popular <em>Destinations</em></h2>
+          <p class="section-sub">From turquoise lagoons to snow-capped peaks — explore the places our travelers love most.</p>
+        </div>
+        <div class="filter-bar fade-up" id="destFilters" role="group" aria-label="Filter destinations by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="beach">Beach</button>
+          <button class="filter-btn" data-filter="adventure">Adventure</button>
+          <button class="filter-btn" data-filter="luxury">Luxury</button>
+          <button class="filter-btn" data-filter="cultural">Cultural</button>
+          <button class="filter-btn" data-filter="nature">Nature</button>
+        </div>
+        <div class="dest-grid" id="destGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= TOUR PACKAGES ================= -->
+    <section class="section section-alt" id="packages">
+      <div class="container">
+        <div class="section-head fade-up">
+          <span class="section-tag">Best Sellers</span>
+          <h2 class="section-title">Featured <em>Tour Packages</em></h2>
+          <p class="section-sub">All-inclusive, expertly planned itineraries with hotels, meals and guides taken care of.</p>
+        </div>
+        <div class="package-controls fade-up">
+          <div class="pkg-filter">
+            <label for="pkgDest">Destination</label>
+            <select id="pkgDest"><option value="all">All Destinations</option></select>
+          </div>
+          <div class="pkg-filter">
+            <label for="pkgPrice">Price Range</label>
+            <select id="pkgPrice">
+              <option value="all">Any Price</option>
+              <option value="0-999">Under $1,000</option>
+              <option value="1000-1999">$1,000 – $1,999</option>
+              <option value="2000-2999">$2,000 – $2,999</option>
+              <option value="3000-99999">$3,000+</option>
+            </select>
+          </div>
+          <div class="pkg-filter">
+            <label for="pkgDuration">Duration</label>
+            <select id="pkgDuration">
+              <option value="all">Any Duration</option>
+              <option value="1-5">1 – 5 Days</option>
+              <option value="6-8">6 – 8 Days</option>
+              <option value="9-30">9+ Days</option>
+            </select>
+          </div>
+          <div class="pkg-filter">
+            <label for="pkgRating">Rating</label>
+            <select id="pkgRating">
+              <option value="all">Any Rating</option>
+              <option value="4.5">4.5+ Stars</option>
+              <option value="4.8">4.8+ Stars</option>
+            </select>
+          </div>
+          <div class="pkg-filter">
+            <label for="pkgSort">Sort By</label>
+            <select id="pkgSort">
+              <option value="recommended">Recommended</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+              <option value="duration">Shortest Duration</option>
+            </select>
+          </div>
+        </div>
+        <p class="pkg-count" id="pkgCount" aria-live="polite"></p>
+        <div class="pkg-grid" id="pkgGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= BOOKING ================= -->
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="section-head fade-up">
+          <span class="section-tag">Reserve Your Seat</span>
+          <h2 class="section-title">Book Your <em>Dream Trip</em></h2>
+          <p class="section-sub">Fill in your details and get an instant price estimate. Our team confirms within 24 hours.</p>
+        </div>
+        <div class="booking-wrap">
+          <form class="booking-form card fade-left" id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bkName">Full Name *</label>
+                <input type="text" id="bkName" name="name" placeholder="e.g. Muhammad Baqir" required>
+                <span class="error-msg"></span>
+              </div>
+              <div class="form-group">
+                <label for="bkEmail">Email Address *</label>
+                <input type="email" id="bkEmail" name="email" placeholder="you@example.com" required>
+                <span class="error-msg"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bkPhone">Phone Number *</label>
+                <input type="tel" id="bkPhone" name="phone" placeholder="+92 300 1234567" required>
+                <span class="error-msg"></span>
+              </div>
+              <div class="form-group">
+                <label for="bkCountry">Country *</label>
+                <input type="text" id="bkCountry" name="country" placeholder="e.g. Pakistan" required>
+                <span class="error-msg"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bkDestination">Destination *</label>
+                <select id="bkDestination" name="destination" required>
+                  <option value="">Select destination</option>
+                </select>
+                <span class="error-msg"></span>
+              </div>
+              <div class="form-group">
+                <label for="bkPackage">Tour Package *</label>
+                <select id="bkPackage" name="package" required>
+                  <option value="">Select package</option>
+                </select>
+                <span class="error-msg"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bkDate">Departure Date *</label>
+                <input type="date" id="bkDate" name="date" required>
+                <span class="error-msg"></span>
+              </div>
+              <div class="form-group">
+                <label for="bkAdults">Adults *</label>
+                <input type="number" id="bkAdults" name="adults" min="1" max="20" value="2" required>
+                <span class="error-msg"></span>
+              </div>
+              <div class="form-group">
+                <label for="bkChildren">Children (2–11 yrs)</label>
+                <input type="number" id="bkChildren" name="children" min="0" max="10" value="0">
+                <span class="error-msg"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bkHotel">Hotel Type *</label>
+                <select id="bkHotel" name="hotel" required>
+                  <option value="3star">3 Star Hotel</option>
+                  <option value="4star">4 Star Hotel</option>
+                  <option value="5star">5 Star Hotel</option>
+                  <option value="resort">Luxury Resort</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="bkTransport">Transportation *</label>
+                <select id="bkTransport" name="transport" required>
+                  <option value="shared">Shared Transport</option>
+                  <option value="private">Private Car</option>
+                  <option value="luxury">Luxury Vehicle</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="bkNotes">Special Requirements</label>
+              <textarea id="bkNotes" name="notes" rows="3" placeholder="Dietary needs, accessibility, celebrations…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block ripple">Confirm Booking Request</button>
+          </form>
+
+          <aside class="price-summary card glass fade-right" aria-label="Booking price summary">
+            <h3>Price Summary</h3>
+            <p class="price-pkg-name" id="summaryPkgName">Select a package to see pricing</p>
+            <ul class="price-lines">
+              <li><span>Base tour cost</span><strong id="sumBase">$0</strong></li>
+              <li><span>Adults cost</span><strong id="sumAdults">$0</strong></li>
+              <li><span>Children cost</span><strong id="sumChildren">$0</strong></li>
+              <li><span>Hotel upgrade</span><strong id="sumHotel">$0</strong></li>
+              <li><span>Transportation</span><strong id="sumTransport">$0</strong></li>
+              <li><span>Taxes &amp; fees (8%)</span><strong id="sumTax">$0</strong></li>
+            </ul>
+            <div class="price-total"><span>Grand Total</span><strong id="sumTotal">$0</strong></div>
+            <p class="price-note">✓ Free cancellation up to 14 days before departure<br>✓ No hidden charges — pay 20% to reserve</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRIP COST CALCULATOR ================= -->
+    <section class="section section-alt" id="calculator">
+      <div class="container">
+        <div class="section-head fade-up">
+          <span class="section-tag">Plan Smart</span>
+          <h2 class="section-title">Trip Budget <em>Calculator</em></h2>
+          <p class="section-sub">Estimate your full trip cost in seconds — hotels, food, transport and activities included.</p>
+        </div>
+        <div class="calc-wrap card fade-up">
+          <div class="calc-inputs">
+            <div class="form-group">
+              <label for="calcDest">Destination</label>
+              <select id="calcDest"></select>
+            </div>
+            <div class="form-group">
+              <label for="calcTravelers">Travelers</label>
+              <input type="number" id="calcTravelers" min="1" max="30" value="2">
+            </div>
+            <div class="form-group">
+              <label for="calcDays">Number of Days</label>
+              <input type="number" id="calcDays" min="1" max="60" value="7">
+            </div>
+            <div class="form-group">
+              <label for="calcHotel">Hotel Category</label>
+              <select id="calcHotel">
+                <option value="120">3 Star — $120/night</option>
+                <option value="200" selected>4 Star — $200/night</option>
+                <option value="350">5 Star — $350/night</option>
+                <option value="600">Luxury Resort — $600/night</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="calcFood">Food Budget / Day / Person ($)</label>
+              <input type="number" id="calcFood" min="0" value="40">
+            </div>
+            <div class="form-group">
+              <label for="calcTransport">Transport Budget ($)</label>
+              <input type="number" id="calcTransport" min="0" value="300">
+            </div>
+            <div class="form-group">
+              <label for="calcActivities">Activities Budget ($)</label>
+              <input type="number" id="calcActivities" min="0" value="500">
+            </div>
+          </div>
+          <div class="calc-results glass" aria-live="polite">
+            <h3>Estimated Cost</h3>
+            <ul class="price-lines">
+              <li><span>Hotel cost</span><strong id="calcHotelCost">$0</strong></li>
+              <li><span>Food cost</span><strong id="calcFoodCost">$0</strong></li>
+              <li><span>Transport cost</span><strong id="calcTransportCost">$0</strong></li>
+              <li><span>Activities cost</span><strong id="calcActivitiesCost">$0</strong></li>
+              <li><span>Estimated taxes (5%)</span><strong id="calcTaxCost">$0</strong></li>
+            </ul>
+            <div class="price-total"><span>Total Trip Cost</span><strong id="calcTotal">$0</strong></div>
+            <div class="calc-per"><span>Cost per traveler</span><strong id="calcPerPerson">$0</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head fade-up">
+          <span class="section-tag">What We Do</span>
+          <h2 class="section-title">Our Travel <em>Services</em></h2>
+          <p class="section-sub">Everything you need for a perfect journey, handled by one dedicated team.</p>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section section-alt" id="about">
+      <div class="container about-wrap">
+        <div class="about-images fade-left">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=600&q=80" alt="Traveler with backpack overlooking mountain valley" class="about-img-1" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=500&q=80" alt="Woman relaxing in infinity pool overlooking the ocean" class="about-img-2" loading="lazy">
+          <div class="about-badge floating">
+            <strong>10+</strong>
+            <span>Years of<br>Experience</span>
+          </div>
+        </div>
+        <div class="about-text fade-right">
+          <span class="section-tag">About WanderLux</span>
+          <h2 class="section-title">Crafting Journeys<br><em>Since 2016</em></h2>
+          <p>WanderLux Travel began with one belief: travel should be effortless, personal and unforgettable. From our head office in Lahore and partner offices in Dubai and Istanbul, our travel designers have planned over 500 tours across 80+ destinations for more than 25,000 travelers.</p>
+          <p><strong>Our mission</strong> is simple — to open the world to every traveler with honest pricing, handpicked hotels, local experts and 24/7 human support from the day you book until the day you're home.</p>
+          <div class="counters">
+            <div class="counter-box"><strong class="counter" data-target="10">0</strong><span>Years Experience</span></div>
+            <div class="counter-box"><strong class="counter" data-target="25" data-suffix="K+">0</strong><span>Happy Travelers</span></div>
+            <div class="counter-box"><strong class="counter" data-target="80">0</strong><span>Destinations</span></div>
+            <div class="counter-box"><strong class="counter" data-target="500">0</strong><span>Tours Completed</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="section-head fade-up">
+          <span class="section-tag">The WanderLux Difference</span>
+          <h2 class="section-title">Why Travelers <em>Choose Us</em></h2>
+        </div>
+        <div class="why-grid" id="whyGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head fade-up">
+          <span class="section-tag">Moments</span>
+          <h2 class="section-title">Travel <em>Gallery</em></h2>
+          <p class="section-sub">Real moments captured by our travelers around the globe.</p>
+        </div>
+        <div class="filter-bar fade-up" id="galleryFilters" role="group" aria-label="Filter gallery by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="beach">Beach</button>
+          <button class="filter-btn" data-filter="mountains">Mountains</button>
+          <button class="filter-btn" data-filter="cities">Cities</button>
+          <button class="filter-btn" data-filter="adventure">Adventure</button>
+          <button class="filter-btn" data-filter="culture">Culture</button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head fade-up">
+          <span class="section-tag">Traveler Stories</span>
+          <h2 class="section-title">What Our <em>Travelers Say</em></h2>
+        </div>
+        <div class="slider fade-up" id="testimonialSlider" aria-roledescription="carousel" aria-label="Traveler testimonials">
+          <div class="slider-track" id="sliderTrack"></div>
+          <button class="slider-btn prev" id="sliderPrev" aria-label="Previous testimonial">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button class="slider-btn next" id="sliderNext" aria-label="Next testimonial">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+          <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Choose testimonial"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BLOG ================= -->
+    <section class="section section-alt" id="blog">
+      <div class="container">
+        <div class="section-head fade-up">
+          <span class="section-tag">Travel Journal</span>
+          <h2 class="section-title">From Our <em>Blog</em></h2>
+          <p class="section-sub">Guides, tips and inspiration from our travel experts.</p>
+        </div>
+        <div class="blog-grid" id="blogGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="section-head fade-up">
+          <span class="section-tag">Need Help?</span>
+          <h2 class="section-title">Frequently Asked <em>Questions</em></h2>
+        </div>
+        <div class="faq-list" id="faqList">
+          <div class="faq-item fade-up">
+            <button class="faq-question" aria-expanded="false">How do I book a tour?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>Choose a package, click "Book Now" and fill in the booking form — you'll get an instant price estimate and a booking reference. Our team then contacts you within 24 hours to confirm details and collect a 20% reservation deposit. You can also book via WhatsApp or by calling our office.</p></div>
+          </div>
+          <div class="faq-item fade-up">
+            <button class="faq-question" aria-expanded="false">Can I customize my travel package?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>Absolutely. Every WanderLux package can be tailored — extend your stay, upgrade hotels, add activities or combine destinations. Mention your preferences in the "Special Requirements" field or talk to a travel designer for a fully custom itinerary.</p></div>
+          </div>
+          <div class="faq-item fade-up">
+            <button class="faq-question" aria-expanded="false">Do you provide visa assistance?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>Yes. We guide you through document preparation, appointment booking and application filing for tourist visas to all destinations we serve. Visa fees are paid directly to embassies; our service covers preparation and follow-up.</p></div>
+          </div>
+          <div class="faq-item fade-up">
+            <button class="faq-question" aria-expanded="false">Are flights included in the packages?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>Package prices cover hotels, transfers, listed meals and activities. International flights are quoted separately so you can choose your preferred airline and cabin class — our flight desk will find you the best available fares.</p></div>
+          </div>
+          <div class="faq-item fade-up">
+            <button class="faq-question" aria-expanded="false">What is your cancellation policy?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>Free cancellation up to 14 days before departure with a full refund of your deposit. Cancellations 7–14 days before departure receive a 50% refund; within 7 days, the deposit is non-refundable but can be applied to a future trip within 12 months.</p></div>
+          </div>
+          <div class="faq-item fade-up">
+            <button class="faq-question" aria-expanded="false">Can I change my travel dates after booking?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>Yes — one free date change is allowed up to 10 days before departure, subject to availability. Later changes may involve hotel or airline fees, which we always confirm with you before applying.</p></div>
+          </div>
+          <div class="faq-item fade-up">
+            <button class="faq-question" aria-expanded="false">Do you offer group discounts?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>Groups of 6+ travelers receive 5% off, and groups of 10+ receive 10% off plus a free tour leader seat. Corporate retreats, university trips and family reunions can request a custom group quote.</p></div>
+          </div>
+          <div class="faq-item fade-up">
+            <button class="faq-question" aria-expanded="false">How can I contact travel support during my trip?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>Every traveler gets a dedicated 24/7 WhatsApp support line and the direct number of a local coordinator at each destination. Whatever happens — a delayed flight or a lost bag — a real human answers within minutes.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+    <section class="newsletter-section" id="newsletter">
+      <div class="container">
+        <div class="newsletter-box glass fade-up">
+          <div class="newsletter-text">
+            <h2>Get Travel Deals First</h2>
+            <p>Join 12,000+ subscribers and receive exclusive offers, new tours and travel tips — straight to your inbox.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-accent ripple">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head fade-up">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact <em>WanderLux</em></h2>
+          <p class="section-sub">Questions, custom trips or partnership ideas — we'd love to hear from you.</p>
+        </div>
+        <div class="contact-wrap">
+          <div class="contact-info fade-left">
+            <div class="contact-card card">
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <div><h4>Office Address</h4><p>Suite 45, Mall One, MM Alam Road,<br>Gulberg III, Lahore, Pakistan</p></div>
+            </div>
+            <div class="contact-card card">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <div><h4>Phone</h4><p><a href="tel:+924235777888">+92 42 3577 7888</a><br><a href="tel:+923001234567">+92 300 1234567</a></p></div>
+            </div>
+            <div class="contact-card card">
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <div><h4>Email</h4><p><a href="mailto:hello@wanderluxtravel.com">hello@wanderluxtravel.com</a><br><a href="mailto:bookings@wanderluxtravel.com">bookings@wanderluxtravel.com</a></p></div>
+            </div>
+            <div class="contact-card card">
+              <span class="contact-icon" aria-hidden="true">🕒</span>
+              <div><h4>Business Hours</h4><p>Mon – Sat: 9:00 AM – 8:00 PM<br>Sunday: 11:00 AM – 5:00 PM</p></div>
+            </div>
+            <a href="https://wa.me/923554159802?text=Hello%2C%20I%20am%20interested%20in%20booking%20a%20travel%20package.%20Please%20provide%20more%20information." target="_blank" rel="noopener" class="btn btn-whatsapp btn-block ripple">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Chat on WhatsApp
+            </a>
+          </div>
+          <form class="contact-form card fade-right" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ctName">Full Name *</label>
+                <input type="text" id="ctName" placeholder="Your name" required>
+                <span class="error-msg"></span>
+              </div>
+              <div class="form-group">
+                <label for="ctEmail">Email *</label>
+                <input type="email" id="ctEmail" placeholder="you@example.com" required>
+                <span class="error-msg"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ctPhone">Phone *</label>
+                <input type="tel" id="ctPhone" placeholder="+92 300 1234567" required>
+                <span class="error-msg"></span>
+              </div>
+              <div class="form-group">
+                <label for="ctSubject">Subject *</label>
+                <input type="text" id="ctSubject" placeholder="e.g. Custom Bali honeymoon" required>
+                <span class="error-msg"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="ctMessage">Message *</label>
+              <textarea id="ctMessage" rows="6" placeholder="Tell us about your dream trip…" required></textarea>
+              <span class="error-msg"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block ripple">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <a href="#home" class="logo" aria-label="WanderLux Travel — Home">
+          <span class="logo-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+          </span>
+          <span class="logo-text">Wander<span>Lux</span></span>
+        </a>
+        <p>A premium international travel agency crafting unforgettable journeys since 2016. Honest pricing, handpicked hotels and 24/7 human support.</p>
+        <div class="socials">
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="X / Twitter"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="Quick links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Tour Packages</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Popular destinations">
+        <h4>Destinations</h4>
+        <ul>
+          <li><a href="#destinations">Maldives</a></li>
+          <li><a href="#destinations">Dubai</a></li>
+          <li><a href="#destinations">Switzerland</a></li>
+          <li><a href="#destinations">Bali</a></li>
+          <li><a href="#destinations">Turkey</a></li>
+          <li><a href="#destinations">Skardu</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Travel services">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">International Tours</a></li>
+          <li><a href="#services">Honeymoon Packages</a></li>
+          <li><a href="#services">Family Vacations</a></li>
+          <li><a href="#services">Hotel Booking</a></li>
+          <li><a href="#services">Flight Assistance</a></li>
+          <li><a href="#services">Visa Assistance</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li>📍 MM Alam Road, Gulberg III, Lahore</li>
+          <li>📞 <a href="tel:+924235777888">+92 42 3577 7888</a></li>
+          <li>✉️ <a href="mailto:hello@wanderluxtravel.com">hello@wanderluxtravel.com</a></li>
+        </ul>
+        <form class="footer-newsletter" id="footerNewsletterForm" novalidate>
+          <label for="footerNewsletterEmail" class="sr-only">Email for newsletter</label>
+          <input type="email" id="footerNewsletterEmail" placeholder="Your email">
+          <button type="submit" class="btn btn-accent" aria-label="Subscribe to newsletter">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 WanderLux Travel. All rights reserved. | Crafted with ❤ for explorers everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= TOUR DETAILS MODAL ================= -->
+  <div class="modal" id="tourModal" role="dialog" aria-modal="true" aria-labelledby="tourModalTitle" hidden>
+    <div class="modal-dialog modal-lg">
+      <button class="modal-close" data-close aria-label="Close details">&times;</button>
+      <div class="modal-body" id="tourModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= BOOKING CONFIRMATION MODAL ================= -->
+  <div class="modal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+    <div class="modal-dialog" id="printArea">
+      <button class="modal-close" data-close aria-label="Close confirmation">&times;</button>
+      <div class="modal-body confirm-body" id="confirmModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= BLOG MODAL ================= -->
+  <div class="modal" id="blogModal" role="dialog" aria-modal="true" aria-labelledby="blogModalTitle" hidden>
+    <div class="modal-dialog modal-lg">
+      <button class="modal-close" data-close aria-label="Close article">&times;</button>
+      <div class="modal-body" id="blogModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&times;</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <span class="lightbox-counter" id="lightboxCounter"></span>
+  </div>
+
+  <!-- ================= FLOATING BUTTONS ================= -->
+  <a href="https://wa.me/923001234567?text=Hello%2C%20I%20am%20interested%20in%20booking%20a%20travel%20package.%20Please%20provide%20more%20information." target="_blank" rel="noopener" class="whatsapp-float" id="whatsappFloat" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <!-- ================= TOASTS + COOKIE ================= -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent" hidden>
+    <p>🍪 We use cookies to improve your browsing experience, personalize offers and analyze traffic. You can accept or decline non-essential cookies.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary" id="cookieAccept">Accept</button>
+      <button class="btn btn-outline" id="cookieDecline">Decline</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
